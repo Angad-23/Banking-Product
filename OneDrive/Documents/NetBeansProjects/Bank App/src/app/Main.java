@@ -34,7 +34,7 @@ public class Main {
         
         switch(choice){
             case "1" -> openAccount(sc, bankService);
-            case "2" -> deposit(sc);
+            case "2" -> deposit(sc, bankService);
             case "3" -> withdraw(sc);
             case "4" -> transfer(sc);
             case "5" -> statement(sc);
